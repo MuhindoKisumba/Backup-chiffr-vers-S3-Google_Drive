@@ -1,0 +1,12 @@
+PostgreSQL
+   ↓
+pg_dump
+   ↓
+backup.dump
+   ↓
+chiffrement AES-256 (.enc)
+   ↓
+Upload S3 / Google Drive
+   ↓
+Purge locale
+
